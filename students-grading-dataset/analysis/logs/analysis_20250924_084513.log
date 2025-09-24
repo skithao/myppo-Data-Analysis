@@ -1,0 +1,17 @@
+2025-09-24 08:45:13,573 - DataAnalysisToolkit - INFO - 开始加载数据集...
+2025-09-24 08:45:13,578 - DataAnalysisToolkit - INFO - 成功加载数据集: student-habits-and-academic-performance-dataset, 形状: (100, 6)
+2025-09-24 08:45:13,580 - DataAnalysisToolkit - INFO - 成功加载数据集: student-health-and-attendance-data, 形状: (100, 5)
+2025-09-24 08:45:13,582 - DataAnalysisToolkit - INFO - 成功加载数据集: student-lifestyle-dataset, 形状: (100, 5)
+2025-09-24 08:45:13,584 - DataAnalysisToolkit - INFO - 成功加载数据集: student-sleep-patterns, 形状: (100, 6)
+2025-09-24 08:45:13,585 - DataAnalysisToolkit - INFO - 成功加载数据集: students-grading-dataset, 形状: (100, 5)
+2025-09-24 08:45:13,587 - DataAnalysisToolkit - INFO - 成功加载数据集: students-performance-dataset, 形状: (100, 6)
+2025-09-24 08:45:13,587 - DataAnalysisToolkit - INFO - 总共加载了 6 个数据集
+2025-09-24 08:45:13,588 - DataAnalysisToolkit - INFO - 开始分析数据集: students-grading-dataset
+2025-09-24 08:45:13,588 - DataAnalysisToolkit - INFO - 计算数据集 students-grading-dataset 的统计指标...
+2025-09-24 08:45:13,602 - DataAnalysisToolkit - INFO - 完成数据集 students-grading-dataset 统计指标计算
+2025-09-24 08:45:13,604 - DataAnalysisToolkit - INFO - 统计结果已保存到: s:\xxq\PPO\data\analysis_results_20250924_084513\statistics\students-grading-dataset_statistics.json
+2025-09-24 08:45:14,032 - DataAnalysisToolkit - INFO - 箱线图已保存: s:\xxq\PPO\data\analysis_results_20250924_084513\figures\students-grading-dataset_boxplot.png
+2025-09-24 08:45:14,873 - DataAnalysisToolkit - INFO - 直方图已保存: s:\xxq\PPO\data\analysis_results_20250924_084513\figures\students-grading-dataset_histogram.png
+2025-09-24 08:45:15,168 - DataAnalysisToolkit - INFO - 相关性热图已保存: s:\xxq\PPO\data\analysis_results_20250924_084513\figures\students-grading-dataset_correlation_heatmap.png
+2025-09-24 08:45:15,422 - DataAnalysisToolkit - INFO - 散点图已保存: s:\xxq\PPO\data\analysis_results_20250924_084513\figures\students-grading-dataset_scatter_homework_completion_vs_student_id.png
+2025-09-24 08:45:15,422 - DataAnalysisToolkit - INFO - 完成数据集 students-grading-dataset 的分析

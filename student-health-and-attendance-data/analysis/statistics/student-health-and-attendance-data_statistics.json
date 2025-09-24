@@ -1,0 +1,131 @@
+{
+  "dataset_name": "student-health-and-attendance-data",
+  "shape": [
+    100,
+    5
+  ],
+  "columns": [
+    "student_id",
+    "health_status",
+    "attendance_rate",
+    "absence_days",
+    "medical_visits"
+  ],
+  "numeric_columns": [
+    "student_id",
+    "attendance_rate",
+    "absence_days",
+    "medical_visits"
+  ],
+  "categorical_columns": [
+    "health_status"
+  ],
+  "missing_values": {},
+  "statistics": {
+    "student_id": {
+      "count": 100,
+      "mean": 50.5,
+      "median": 50.5,
+      "std": 29.011491975882016,
+      "min": 1.0,
+      "max": 100.0,
+      "q25": 25.75,
+      "q75": 75.25,
+      "iqr": 49.5,
+      "skewness": 0.0,
+      "kurtosis": -1.2,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9547247449577694,
+        "shapiro_p_value": 0.0017217221937625906,
+        "is_normal": false
+      }
+    },
+    "attendance_rate": {
+      "count": 100,
+      "mean": 0.817573970366781,
+      "median": 0.8344796776640883,
+      "std": 0.11718973160151772,
+      "min": 0.6022028536077324,
+      "max": 0.9983713517412128,
+      "q25": 0.7074618058764675,
+      "q75": 0.9205090956587965,
+      "iqr": 0.213047289782329,
+      "skewness": -0.2667375950489968,
+      "kurtosis": -1.1537212229853029,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9431137555497529,
+        "shapiro_p_value": 0.0003000825913548606,
+        "is_normal": false
+      }
+    },
+    "absence_days": {
+      "count": 100,
+      "mean": 5.31,
+      "median": 5.0,
+      "std": 2.1681579949139063,
+      "min": 1.0,
+      "max": 12.0,
+      "q25": 4.0,
+      "q75": 7.0,
+      "iqr": 3.0,
+      "skewness": 0.47651742936362884,
+      "kurtosis": 0.18477333142910846,
+      "outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "values": [
+          12
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9647066846512333,
+        "shapiro_p_value": 0.008832228448764612,
+        "is_normal": false
+      }
+    },
+    "medical_visits": {
+      "count": 100,
+      "mean": 1.92,
+      "median": 2.0,
+      "std": 1.4402581137919113,
+      "min": 0.0,
+      "max": 6.0,
+      "q25": 1.0,
+      "q75": 3.0,
+      "iqr": 2.0,
+      "skewness": 0.5359130455260099,
+      "kurtosis": -0.11051859549725762,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9194497005294435,
+        "shapiro_p_value": 1.3161162475152957e-05,
+        "is_normal": false
+      }
+    },
+    "health_status": {
+      "unique_count": 4,
+      "most_frequent": "excellent",
+      "most_frequent_count": 27,
+      "value_counts": {
+        "excellent": 27,
+        "fair": 27,
+        "poor": 26,
+        "good": 20
+      }
+    }
+  }
+}

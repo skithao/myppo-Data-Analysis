@@ -1,0 +1,144 @@
+{
+  "dataset_name": "student-lifestyle-dataset",
+  "shape": [
+    100,
+    5
+  ],
+  "columns": [
+    "student_id",
+    "exercise_hours_week",
+    "social_time_hours",
+    "study_time_hours",
+    "screen_time_hours"
+  ],
+  "numeric_columns": [
+    "student_id",
+    "exercise_hours_week",
+    "social_time_hours",
+    "study_time_hours",
+    "screen_time_hours"
+  ],
+  "categorical_columns": [],
+  "missing_values": {},
+  "statistics": {
+    "student_id": {
+      "count": 100,
+      "mean": 50.5,
+      "median": 50.5,
+      "std": 29.011491975882016,
+      "min": 1.0,
+      "max": 100.0,
+      "q25": 25.75,
+      "q75": 75.25,
+      "iqr": 49.5,
+      "skewness": 0.0,
+      "kurtosis": -1.2,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9547247449577694,
+        "shapiro_p_value": 0.0017217221937625906,
+        "is_normal": false
+      }
+    },
+    "exercise_hours_week": {
+      "count": 100,
+      "mean": 5.114771680562152,
+      "median": 5.2749947232899,
+      "std": 1.9393542847470862,
+      "min": -0.0790980735593578,
+      "max": 9.847880044299677,
+      "q25": 3.853575914243188,
+      "q75": 6.459198597470851,
+      "iqr": 2.605622683227663,
+      "skewness": -0.2569565550651256,
+      "kurtosis": 0.05446806205801291,
+      "outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "values": [
+          -0.0790980735593578
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9907028216036007,
+        "shapiro_p_value": 0.7212949851718384,
+        "is_normal": true
+      }
+    },
+    "social_time_hours": {
+      "count": 100,
+      "mean": 9.515421558727054,
+      "median": 9.348458062766309,
+      "std": 2.9942490976445377,
+      "min": 3.510895252700472,
+      "max": 19.12057101324119,
+      "q25": 7.425884474451676,
+      "q75": 11.292034186143438,
+      "iqr": 3.8661497116917616,
+      "skewness": 0.24522997221406537,
+      "kurtosis": -0.0802917764107125,
+      "outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "values": [
+          19.12057101324119
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9858389584516467,
+        "shapiro_p_value": 0.36438501858584976,
+        "is_normal": true
+      }
+    },
+    "study_time_hours": {
+      "count": 100,
+      "mean": 25.51681377308228,
+      "median": 24.602209598926933,
+      "std": 8.28492570815349,
+      "min": 9.4491806178928,
+      "max": 44.95528590081625,
+      "q25": 19.332891680269682,
+      "q75": 31.925760626978548,
+      "iqr": 12.592868946708865,
+      "skewness": 0.23061952337842467,
+      "kurtosis": -0.6858419793710482,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9773593611347078,
+        "shapiro_p_value": 0.08260850242602683,
+        "is_normal": true
+      }
+    },
+    "screen_time_hours": {
+      "count": 100,
+      "mean": 3.4712569133246034,
+      "median": 3.348550261746688,
+      "std": 1.9783662440804581,
+      "min": -0.5074856202789091,
+      "max": 7.943856996040004,
+      "q25": 2.010752078119934,
+      "q75": 4.889324443135909,
+      "iqr": 2.8785723650159745,
+      "skewness": 0.201074017859463,
+      "kurtosis": -0.40148835528360216,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9863243491778033,
+        "shapiro_p_value": 0.39381464166874225,
+        "is_normal": true
+      }
+    }
+  }
+}

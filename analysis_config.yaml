@@ -1,0 +1,230 @@
+# 数据分析工具包配置文件
+# Author: sunsky
+# Created: 2025-09-25
+# 功能：定义分析参数、可视化设置和输出规范
+
+# 基础配置
+analysis:
+  # 数据目录设置
+  data_directory: "."
+  output_directory: "analysis_results"
+  
+  # 日志配置
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_to_file: true
+  log_to_console: true
+  
+  # 分析参数
+  statistical_tests:
+    significance_level: 0.05
+    normality_test: "shapiro"  # shapiro, anderson, kstest
+    outlier_detection: "iqr"   # iqr, zscore, isolation_forest
+    outlier_threshold: 1.5
+  
+  # 缺失值处理
+  missing_values:
+    threshold_percentage: 50  # 超过50%缺失值的列将被标记
+    imputation_method: "mean"  # mean, median, mode, drop
+  
+# 可视化配置
+visualization:
+  # IEEE标准配色方案
+  colors:
+    deep_blue: "#2878B5"      # RGB(40,120,181)
+    light_blue: "#9AC9DB"     # RGB(154,201,219)
+    light_orange: "#F8AC8C"   # RGB(248,172,140)
+    red: "#C82423"            # RGB(200,36,35)
+    light_red: "#FF8884"      # RGB(255,136,132)
+  
+  # 图表尺寸配置（IEEE标准，单位：厘米）
+  figure_sizes:
+    single_column: [8, 6]     # 单栏图表
+    double_column: [16, 12]   # 双栏图表
+    square: [8, 8]            # 方形图表
+    wide: [16, 8]             # 宽屏图表
+  
+  # 图像输出设置
+  output:
+    dpi: 300                  # 分辨率
+    format: "png"             # png, pdf, svg
+    bbox_inches: "tight"      # 边界框设置
+    transparent: false        # 透明背景
+  
+  # 字体设置
+  fonts:
+    family: ["DejaVu Sans", "SimHei", "Arial Unicode MS"]
+    size:
+      title: 12
+      label: 10
+      tick: 9
+      legend: 8
+      annotation: 8
+  
+  # 图表样式
+  style:
+    use_science_plots: true   # 使用SciencePlots样式
+    grid: true                # 显示网格
+    grid_alpha: 0.3           # 网格透明度
+    line_width: 2             # 线条宽度
+    marker_size: 50           # 标记大小
+    alpha: 0.7                # 透明度
+
+# 统计分析配置
+statistics:
+  # 描述性统计
+  descriptive:
+    include_percentiles: [25, 50, 75, 90, 95]
+    include_moments: true     # 包含偏度和峰度
+    include_outliers: true    # 包含异常值分析
+  
+  # 相关性分析
+  correlation:
+    method: "pearson"         # pearson, spearman, kendall
+    significance_test: true   # 进行显著性检验
+    multiple_correction: "bonferroni"  # 多重比较校正
+  
+  # 分布检验
+  distribution:
+    normality_tests: ["shapiro", "anderson", "kstest"]
+    plot_qq: true             # 绘制Q-Q图
+    plot_histogram: true      # 绘制直方图
+
+# 高级可视化配置
+advanced_plots:
+  # 火山图设置
+  volcano_plot:
+    fold_change_threshold: 1.5
+    p_value_threshold: 0.05
+    log_transform: true
+    annotate_significant: true
+    max_annotations: 10
+  
+  # 小提琴图设置
+  violin_plot:
+    show_means: true
+    show_medians: true
+    show_quartiles: true
+    bandwidth_method: "scott"  # scott, silverman
+  
+  # PCA设置
+  pca:
+    n_components: 2
+    standardize: true
+    plot_loadings: true
+    explained_variance_threshold: 0.95
+  
+  # 聚类分析设置
+  clustering:
+    methods: ["kmeans", "hierarchical", "dbscan"]
+    k_range: [2, 3, 4, 5, 6, 7, 8]
+    evaluation_metrics: ["silhouette", "calinski_harabasz", "davies_bouldin"]
+    plot_dendrogram: true
+
+# 输出报告配置
+report:
+  # 报告格式
+  formats: ["markdown", "html", "pdf"]
+  
+  # 报告内容
+  include_sections:
+    - "data_overview"
+    - "descriptive_statistics"
+    - "missing_values_analysis"
+    - "correlation_analysis"
+    - "distribution_analysis"
+    - "outlier_analysis"
+    - "visualization_gallery"
+    - "conclusions"
+  
+  # 模板设置
+  template:
+    title: "数据分析报告"
+    author: "sunsky"
+    date_format: "%Y-%m-%d %H:%M:%S"
+    language: "zh-CN"
+  
+  # 图表嵌入设置
+  figures:
+    embed_in_report: true
+    create_gallery: true
+    thumbnail_size: [200, 150]
+
+# 性能优化配置
+performance:
+  # 内存管理
+  memory:
+    chunk_size: 10000         # 大数据集分块处理大小
+    max_memory_usage: "2GB"   # 最大内存使用量
+  
+  # 并行处理
+  parallel:
+    enable: true
+    n_jobs: -1                # 使用所有可用CPU核心
+    backend: "threading"      # threading, multiprocessing
+  
+  # 缓存设置
+  cache:
+    enable: true
+    cache_dir: ".cache"
+    max_cache_size: "1GB"
+
+# 数据集特定配置
+datasets:
+  # 学生习惯与学术表现数据集
+  student_habits:
+    primary_key: "student_id"
+    target_variable: "math_score"
+    categorical_columns: ["parental_education", "lunch_type"]
+    numerical_columns: ["math_score", "reading_score", "writing_score"]
+    
+  # 学生健康与出勤数据集
+  student_health:
+    primary_key: "student_id"
+    target_variable: "attendance_rate"
+    categorical_columns: ["health_status"]
+    numerical_columns: ["attendance_rate", "absence_days", "medical_visits"]
+    
+  # 学生生活方式数据集
+  student_lifestyle:
+    primary_key: "student_id"
+    target_variable: "study_time_hours"
+    categorical_columns: []
+    numerical_columns: ["exercise_hours_week", "social_time_hours", "study_time_hours", "screen_time_hours"]
+    
+  # 学生睡眠模式数据集
+  student_sleep:
+    primary_key: "student_id"
+    target_variable: "academic_score"
+    categorical_columns: []
+    numerical_columns: ["sleep_hours", "sleep_quality", "bedtime_hour", "wakeup_hour", "academic_score"]
+    
+  # 学生评分数据集
+  student_grading:
+    primary_key: "student_id"
+    target_variable: "math_score"
+    categorical_columns: []
+    numerical_columns: ["math_score", "english_score", "attendance_rate", "homework_completion"]
+    
+  # 学生表现数据集
+  student_performance:
+    primary_key: "student_id"
+    target_variable: "math_score"
+    categorical_columns: ["parental_education", "lunch_type"]
+    numerical_columns: ["math_score", "reading_score", "writing_score"]
+
+# 实验配置
+experiment:
+  # 实验ID生成规则
+  id_format: "DataAnalysis-{date}-V{version}"
+  
+  # 可重现性设置
+  random_seed: 42
+  
+  # 版本控制
+  track_versions: true
+  save_intermediate_results: true
+  
+  # 实验记录
+  log_parameters: true
+  log_metrics: true
+  log_artifacts: true

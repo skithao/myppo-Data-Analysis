@@ -1,0 +1,180 @@
+# 数据分析工具包配置文件
+# Author: sunsky
+# 创建时间: 2025-01-24
+
+# 可视化样式配置
+visualization:
+  # 配色方案
+  colors:
+    primary: "#8ECFC9"      # 主色调 - 青绿色
+    secondary: "#FFBE7A"    # 辅助色 - 橙色
+    accent: "#FA7F6F"       # 强调色 - 红色
+    neutral: "#82B0D2"      # 中性色 - 蓝色
+    background: "#F5F5F5"   # 背景色 - 浅灰
+    grid: "#E0E0E0"         # 网格线 - 灰色
+    text: "#333333"         # 文字颜色 - 深灰
+  
+  # 字体配置
+  fonts:
+    family: "Microsoft YaHei"  # 优先使用微软雅黑
+    fallback: ["SimHei", "DejaVu Sans", "Arial"]  # 备选字体
+    sizes:
+      title: 16             # 主标题字号
+      subtitle: 14          # 副标题字号
+      label: 12             # 坐标轴标签字号
+      legend: 10            # 图例字号
+      annotation: 9         # 注释字号
+  
+  # 图像尺寸配置
+  figure_sizes:
+    small: [8, 6]           # 小图
+    medium: [10, 8]         # 中图
+    large: [12, 10]         # 大图
+    wide: [16, 8]           # 宽图
+    tall: [8, 12]           # 高图
+    multipanel: [16, 12]    # 多面板图
+  
+  # 图像质量配置
+  quality:
+    dpi: 300                # 分辨率
+    format: "png"           # 默认格式
+    bbox_inches: "tight"    # 边界框
+    transparent: false      # 透明背景
+  
+  # 样式配置
+  styles:
+    line_width: 2           # 线条宽度
+    marker_size: 6          # 标记大小
+    alpha: 0.7              # 透明度
+    grid_alpha: 0.3         # 网格透明度
+    edge_width: 0.8         # 边框宽度
+
+# 数据处理配置
+data_processing:
+  # 缺失值处理
+  missing_values:
+    strategy: "auto"        # 自动选择策略
+    threshold: 0.5          # 缺失值比例阈值
+    fill_methods:
+      numerical: "median"   # 数值型变量填充方法
+      categorical: "mode"   # 分类变量填充方法
+  
+  # 异常值检测
+  outliers:
+    method: "iqr"           # 检测方法：iqr, zscore, isolation
+    threshold: 1.5          # IQR倍数阈值
+    zscore_threshold: 3     # Z-score阈值
+  
+  # 数据类型推断
+  dtype_inference:
+    auto_convert: true      # 自动转换数据类型
+    date_columns: []        # 日期列名
+    category_threshold: 10  # 分类变量阈值
+
+# 统计分析配置
+statistics:
+  # 描述性统计
+  descriptive:
+    percentiles: [0.25, 0.5, 0.75, 0.9, 0.95]  # 分位数
+    include_skewness: true   # 包含偏度
+    include_kurtosis: true   # 包含峰度
+  
+  # 相关性分析
+  correlation:
+    method: "pearson"       # 相关系数方法
+    threshold: 0.7          # 高相关性阈值
+    p_value_threshold: 0.05 # 显著性水平
+  
+  # 假设检验
+  hypothesis_testing:
+    alpha: 0.05             # 显著性水平
+    multiple_testing: "bonferroni"  # 多重检验校正
+
+# 可视化图表配置
+plots:
+  # 箱线图配置
+  boxplot:
+    show_outliers: true     # 显示异常值
+    notch: false            # 显示置信区间
+    patch_artist: true      # 填充颜色
+  
+  # 直方图配置
+  histogram:
+    bins: "auto"            # 分箱数量
+    density: false          # 显示密度
+    show_kde: true          # 显示核密度估计
+  
+  # 散点图配置
+  scatter:
+    alpha: 0.6              # 透明度
+    size: 30                # 点大小
+    show_regression: true   # 显示回归线
+  
+  # 热图配置
+  heatmap:
+    annot: true             # 显示数值
+    fmt: ".2f"              # 数值格式
+    cmap: "RdYlBu_r"        # 颜色映射
+    center: 0               # 中心值
+  
+  # 小提琴图配置
+  violin:
+    inner: "box"            # 内部显示：box, quartile, point, stick
+    split: false            # 分割显示
+  
+  # 桑基图配置
+  sankey:
+    node_thickness: 20      # 节点厚度
+    node_pad: 15            # 节点间距
+    link_alpha: 0.6         # 连接线透明度
+
+# 输出配置
+output:
+  # 目录结构
+  directories:
+    plots: "plots"          # 图表目录
+    reports: "reports"      # 报告目录
+    logs: "logs"            # 日志目录
+    data: "processed_data"  # 处理后数据目录
+  
+  # 文件命名
+  naming:
+    timestamp_format: "%Y%m%d_%H%M%S"  # 时间戳格式
+    include_experiment_id: true        # 包含实验ID
+  
+  # 报告配置
+  reports:
+    format: "markdown"      # 报告格式
+    include_plots: true     # 包含图表
+    auto_summary: true      # 自动生成摘要
+
+# 日志配置
+logging:
+  level: "INFO"             # 日志级别
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_rotation: true       # 文件轮转
+  max_size: "10MB"          # 最大文件大小
+  backup_count: 5           # 备份文件数量
+
+# 性能配置
+performance:
+  # 内存管理
+  memory:
+    chunk_size: 10000       # 分块处理大小
+    low_memory: false       # 低内存模式
+  
+  # 并行处理
+  parallel:
+    n_jobs: -1              # 并行作业数（-1表示使用所有CPU）
+    backend: "threading"    # 并行后端
+
+# 实验配置
+experiment:
+  # 随机种子
+  random_seed: 42           # 随机种子
+  
+  # 实验追踪
+  tracking:
+    enabled: true           # 启用实验追踪
+    auto_log: true          # 自动记录
+    save_config: true       # 保存配置文件

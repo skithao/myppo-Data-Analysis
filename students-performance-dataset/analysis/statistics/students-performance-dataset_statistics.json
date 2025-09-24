@@ -1,0 +1,145 @@
+{
+  "dataset_name": "students-performance-dataset",
+  "shape": [
+    100,
+    6
+  ],
+  "columns": [
+    "student_id",
+    "math_score",
+    "reading_score",
+    "writing_score",
+    "parental_education",
+    "lunch_type"
+  ],
+  "numeric_columns": [
+    "student_id",
+    "math_score",
+    "reading_score",
+    "writing_score"
+  ],
+  "categorical_columns": [
+    "parental_education",
+    "lunch_type"
+  ],
+  "missing_values": {},
+  "statistics": {
+    "student_id": {
+      "count": 100,
+      "mean": 50.5,
+      "median": 50.5,
+      "std": 29.011491975882016,
+      "min": 1.0,
+      "max": 100.0,
+      "q25": 25.75,
+      "q75": 75.25,
+      "iqr": 49.5,
+      "skewness": 0.0,
+      "kurtosis": -1.2,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9547247449577694,
+        "shapiro_p_value": 0.0017217221937625906,
+        "is_normal": false
+      }
+    },
+    "math_score": {
+      "count": 100,
+      "mean": 71.34288744162332,
+      "median": 71.64502620195988,
+      "std": 16.558766536346447,
+      "min": 25.57928169760006,
+      "max": 110.02892212770573,
+      "q25": 61.44942468813218,
+      "q75": 82.00487030518092,
+      "iqr": 20.555445617048733,
+      "skewness": -0.20523024120568292,
+      "kurtosis": 0.029132650812286442,
+      "outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "values": [
+          29.01535984514878,
+          25.57928169760006
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9931333003531407,
+        "shapiro_p_value": 0.8959704552821353,
+        "is_normal": true
+      }
+    },
+    "reading_score": {
+      "count": 100,
+      "mean": 70.80869090601301,
+      "median": 71.61306010882048,
+      "std": 15.989685005817535,
+      "min": 33.292587476044766,
+      "max": 116.19623490739318,
+      "q25": 61.56599424499312,
+      "q75": 80.2669531632844,
+      "iqr": 18.700958918291278,
+      "skewness": -0.16633707891296806,
+      "kurtosis": 0.27030446121428797,
+      "outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "values": [
+          33.292587476044766,
+          116.19623490739318
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9863420511650843,
+        "shapiro_p_value": 0.39492052331162086,
+        "is_normal": true
+      }
+    },
+    "writing_score": {
+      "count": 100,
+      "mean": 69.08494147806273,
+      "median": 68.28628613540212,
+      "std": 16.041812706390647,
+      "min": 36.64453773993701,
+      "max": 112.01644602667017,
+      "q25": 56.33725446083419,
+      "q75": 79.33783652565273,
+      "iqr": 23.000582064818545,
+      "skewness": 0.442492606039788,
+      "kurtosis": -0.15726585896939937,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9804736543192496,
+        "shapiro_p_value": 0.14469549104887136,
+        "is_normal": true
+      }
+    },
+    "parental_education": {
+      "unique_count": 3,
+      "most_frequent": "bachelor",
+      "most_frequent_count": 37,
+      "value_counts": {
+        "bachelor": 37,
+        "high_school": 34,
+        "master": 29
+      }
+    },
+    "lunch_type": {
+      "unique_count": 2,
+      "most_frequent": "free_reduced",
+      "most_frequent_count": 53,
+      "value_counts": {
+        "free_reduced": 53,
+        "standard": 47
+      }
+    }
+  }
+}

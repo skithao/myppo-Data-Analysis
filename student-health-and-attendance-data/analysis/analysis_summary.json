@@ -1,0 +1,10 @@
+{
+  "analysis_time": "2025-09-24T08:32:19.976615",
+  "config_used": "analysis_config.yaml",
+  "datasets_analyzed": [
+    "student-health-and-attendance-data"
+  ],
+  "total_datasets": 1,
+  "output_directory": "s:\\xxq\\PPO\\data\\analysis_results_20250924_083216",
+  "analysis_status": "completed"
+}

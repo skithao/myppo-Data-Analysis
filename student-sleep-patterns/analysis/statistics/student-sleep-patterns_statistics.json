@@ -1,0 +1,165 @@
+{
+  "dataset_name": "student-sleep-patterns",
+  "shape": [
+    100,
+    6
+  ],
+  "columns": [
+    "student_id",
+    "sleep_hours",
+    "sleep_quality",
+    "bedtime_hour",
+    "wakeup_hour",
+    "academic_score"
+  ],
+  "numeric_columns": [
+    "student_id",
+    "sleep_hours",
+    "sleep_quality",
+    "bedtime_hour",
+    "wakeup_hour",
+    "academic_score"
+  ],
+  "categorical_columns": [],
+  "missing_values": {},
+  "statistics": {
+    "student_id": {
+      "count": 100,
+      "mean": 50.5,
+      "median": 50.5,
+      "std": 29.011491975882016,
+      "min": 1.0,
+      "max": 100.0,
+      "q25": 25.75,
+      "q75": 75.25,
+      "iqr": 49.5,
+      "skewness": 0.0,
+      "kurtosis": -1.2,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9547247449577694,
+        "shapiro_p_value": 0.0017217221937625906,
+        "is_normal": false
+      }
+    },
+    "sleep_hours": {
+      "count": 100,
+      "mean": 7.199570335881,
+      "median": 7.343037539721591,
+      "std": 1.541910296855023,
+      "min": 3.1008397828198406,
+      "max": 10.482289385224613,
+      "q25": 6.087873941276906,
+      "q75": 8.245994691011992,
+      "iqr": 2.158120749735086,
+      "skewness": -0.21994348841889266,
+      "kurtosis": -0.2535099278802604,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9909936170699278,
+        "shapiro_p_value": 0.7444696470851597,
+        "is_normal": true
+      }
+    },
+    "sleep_quality": {
+      "count": 100,
+      "mean": 2.85,
+      "median": 3.0,
+      "std": 1.3807844352271852,
+      "min": 1.0,
+      "max": 5.0,
+      "q25": 2.0,
+      "q75": 4.0,
+      "iqr": 2.0,
+      "skewness": 0.1576872684889032,
+      "kurtosis": -1.2223191269520413,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.8918934851013633,
+        "shapiro_p_value": 5.992797436585632e-07,
+        "is_normal": false
+      }
+    },
+    "bedtime_hour": {
+      "count": 100,
+      "mean": 22.59,
+      "median": 23.0,
+      "std": 1.110964636810022,
+      "min": 21.0,
+      "max": 24.0,
+      "q25": 22.0,
+      "q75": 24.0,
+      "iqr": 2.0,
+      "skewness": -0.1188735551543778,
+      "kurtosis": -1.3247911747813539,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.85726008546237,
+        "shapiro_p_value": 2.2201914099024595e-08,
+        "is_normal": false
+      }
+    },
+    "wakeup_hour": {
+      "count": 100,
+      "mean": 7.12,
+      "median": 7.0,
+      "std": 0.8075402232218604,
+      "min": 6.0,
+      "max": 8.0,
+      "q25": 6.0,
+      "q75": 8.0,
+      "iqr": 2.0,
+      "skewness": -0.22340831174530668,
+      "kurtosis": -1.4305037082740752,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.7900462525683422,
+        "shapiro_p_value": 1.238860420855816e-10,
+        "is_normal": false
+      }
+    },
+    "academic_score": {
+      "count": 100,
+      "mean": 73.56383540774857,
+      "median": 73.73259512562959,
+      "std": 14.096705033412439,
+      "min": 35.67136536716757,
+      "max": 107.26173248136404,
+      "q25": 63.437017941240356,
+      "q75": 83.40390973347557,
+      "iqr": 19.966891792235216,
+      "skewness": -0.019920267549728334,
+      "kurtosis": -0.18497537845844514,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9931753610614209,
+        "shapiro_p_value": 0.898411186824905,
+        "is_normal": true
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "analysis_time": "2025-09-24T08:27:56.728179",
+  "config_used": "analysis_config.yaml",
+  "datasets_analyzed": [
+    "student-habits-and-academic-performance-dataset"
+  ],
+  "total_datasets": 1,
+  "output_directory": "s:\\xxq\\PPO\\data\\analysis_results_20250924_082752",
+  "analysis_status": "completed"
+}

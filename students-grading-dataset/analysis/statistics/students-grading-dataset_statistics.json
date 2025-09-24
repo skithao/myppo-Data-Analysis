@@ -1,0 +1,142 @@
+{
+  "dataset_name": "students-grading-dataset",
+  "shape": [
+    100,
+    5
+  ],
+  "columns": [
+    "student_id",
+    "math_score",
+    "english_score",
+    "attendance_rate",
+    "homework_completion"
+  ],
+  "numeric_columns": [
+    "student_id",
+    "math_score",
+    "english_score",
+    "attendance_rate",
+    "homework_completion"
+  ],
+  "categorical_columns": [],
+  "missing_values": {},
+  "statistics": {
+    "student_id": {
+      "count": 100,
+      "mean": 50.5,
+      "median": 50.5,
+      "std": 29.011491975882016,
+      "min": 1.0,
+      "max": 100.0,
+      "q25": 25.75,
+      "q75": 75.25,
+      "iqr": 49.5,
+      "skewness": 0.0,
+      "kurtosis": -1.2,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9547247449577694,
+        "shapiro_p_value": 0.0017217221937625906,
+        "is_normal": false
+      }
+    },
+    "math_score": {
+      "count": 100,
+      "mean": 79.66726336907514,
+      "median": 79.2542722035658,
+      "std": 11.165321794958952,
+      "min": 55.04241277147223,
+      "max": 104.96608877244957,
+      "q25": 71.33781490432675,
+      "q75": 86.63074163795591,
+      "iqr": 15.292926733629159,
+      "skewness": 0.11023063308425184,
+      "kurtosis": -0.4662008651612428,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9897714780452923,
+        "shapiro_p_value": 0.6461350822110389,
+        "is_normal": true
+      }
+    },
+    "english_score": {
+      "count": 100,
+      "mean": 78.11762101673104,
+      "median": 77.67186680018732,
+      "std": 13.608910764946957,
+      "min": 35.925286275866895,
+      "max": 109.80298775730802,
+      "q25": 68.46781558654811,
+      "q75": 88.19613852604266,
+      "iqr": 19.728322939494547,
+      "skewness": -0.08161622564379192,
+      "kurtosis": -0.01692663793633775,
+      "outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "values": [
+          35.925286275866895
+        ]
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9918427755057817,
+        "shapiro_p_value": 0.8097217607950309,
+        "is_normal": true
+      }
+    },
+    "attendance_rate": {
+      "count": 100,
+      "mean": 0.8432392510267792,
+      "median": 0.8464124135423623,
+      "std": 0.07947763102612009,
+      "min": 0.7050980672369962,
+      "max": 0.992699754540138,
+      "q25": 0.7688405836154351,
+      "q75": 0.8993390084641564,
+      "iqr": 0.13049842484872132,
+      "skewness": 0.03040087544683196,
+      "kurtosis": -1.1146313347767745,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9591833875926441,
+        "shapiro_p_value": 0.003518174133712943,
+        "is_normal": false
+      }
+    },
+    "homework_completion": {
+      "count": 100,
+      "mean": 0.8158307856870161,
+      "median": 0.8172242230385618,
+      "std": 0.12241282744335721,
+      "min": 0.600925040220171,
+      "max": 0.9997320838780168,
+      "q25": 0.7293176744336577,
+      "q75": 0.9219338510863768,
+      "iqr": 0.19261617665271913,
+      "skewness": -0.13932299579424223,
+      "kurtosis": -1.1818248236342892,
+      "outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "values": []
+      },
+      "normality_test": {
+        "shapiro_stat": 0.9394293903205799,
+        "shapiro_p_value": 0.00017797589654221897,
+        "is_normal": false
+      }
+    }
+  }
+}
